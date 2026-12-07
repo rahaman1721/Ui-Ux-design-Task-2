@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="E-Commerce Retail Platform UI/UX" />
+</div>
+
 # Modern E-Commerce Platform — UI/UX Interaction Design
 
 [![Design](https://img.shields.io/badge/Figma-E--Commerce_UI%2FUX-F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)](https://figma.com)
