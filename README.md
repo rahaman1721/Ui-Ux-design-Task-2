@@ -54,8 +54,7 @@ Watch the complete interactive interface demonstration:
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#UIUXDesigner #EcommerceUX #Figma #Prototyping #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: UIUXDesigner, EcommerceUX, Figma, Prototyping, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
